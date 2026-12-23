@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jan Shello Cabilin</title>
+<meta name="description" content="Jan Shello Cabilin is a computer engineering student in Manila with skills in IT support, embedded systems, programming and networking.">
+<meta name="theme-color" content="#08041a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3CradialGradient id='g'%3E%3Cstop offset='0' stop-color='%23fff8dc'/%3E%3Cstop offset='.35' stop-color='%23ffc230'/%3E%3Cstop offset='.65' stop-color='%23ff5c20'/%3E%3Cstop offset='1' stop-color='%23de206e'/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='%2308041a'/%3E%3Ccircle cx='16' cy='16' r='10' fill='url(%23g)'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@300..800&display=swap">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<canvas id="heat" aria-hidden="true"></canvas>
+<div class="progress" aria-hidden="true"></div>
+
+<header class="nav">
+  <a class="brand" href="#top">Jan Shello</a>
+  <nav aria-label="Sections">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <h1 aria-label="Jan Shello Cabilin">
+      <span class="line first" data-letters>Jan Shello</span>
+      <span class="line second" data-letters>Cabilin</span>
+    </h1>
+    <div class="intro">
+      <div class="hello">
+        <span class="me"><img src="images/jan-cutout.webp" width="863" height="1331" alt="Portrait of Jan Shello Cabilin"></span>
+        <p class="who">Computer engineering student who fixes computers, builds embedded hardware and writes the code that runs on it.</p>
+      </div>
+      <div class="cta">
+        <p>Based in Manila, Philippines.</p>
+        <p class="actions">
+          <a class="button" href="mailto:janshello15@gmail.com">Email me</a>
+          <a class="quiet" href="https://www.linkedin.com/in/jscabilin" target="_blank" rel="noopener">LinkedIn</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="say"><p class="statement" data-words>I'm a computer engineering student at the Polytechnic University of the Philippines, and I work on both the hardware and the software side.</p></div>
+    <div class="bio">
+    <div class="photo"><img src="images/jan-suit.webp" width="826" height="806" alt="Jan Shello Cabilin in a dark suit and glasses"></div>
+    <div class="story">
+      <p data-in>I've been repairing PCs for clients and tutoring other students since 2023. In 2025 I joined Open Access BPO as an IT intern, where I supported end users and saw how a professional IT team runs.</p>
+      <p data-in>At school I study microprocessors, networks, control systems and programming, and I put them into practice by building devices around the ESP32.</p>
+      <p data-in>I speak Filipino natively and I'm proficient in English.</p>
+    </div>
+    </div>
+  </section>
+
+  <section class="skills" id="skills">
+    <div class="pin">
+    <h2 data-rise>What I can do</h2>
+    <div class="deck">
+      <article>
+        <h3>Fix and set up computers</h3>
+        <svg class="art fan" viewBox="0 0 200 200" aria-hidden="true"><rect x="8" y="8" width="184" height="184" rx="26"/><circle cx="100" cy="100" r="80"/><g class="spin"><path transform="rotate(0.0 100 100)" d="M108 84C112 56 128 40 152 42C150 66 138 84 116 94"/><path transform="rotate(51.4 100 100)" d="M108 84C112 56 128 40 152 42C150 66 138 84 116 94"/><path transform="rotate(102.9 100 100)" d="M108 84C112 56 128 40 152 42C150 66 138 84 116 94"/><path transform="rotate(154.3 100 100)" d="M108 84C112 56 128 40 152 42C150 66 138 84 116 94"/><path transform="rotate(205.7 100 100)" d="M108 84C112 56 128 40 152 42C150 66 138 84 116 94"/><path transform="rotate(257.1 100 100)" d="M108 84C112 56 128 40 152 42C150 66 138 84 116 94"/><path transform="rotate(308.6 100 100)" d="M108 84C112 56 128 40 152 42C150 66 138 84 116 94"/><circle cx="100" cy="100" r="18"/></g><g class="dots"><circle cx="26" cy="26" r="5"/><circle cx="174" cy="26" r="5"/><circle cx="26" cy="174" r="5"/><circle cx="174" cy="174" r="5"/></g></svg>
+        <p>I've done this as an IT intern and for my own clients, from first diagnosis to a working machine.</p>
+        <ul><li>PC assembly and repair</li><li>Hardware diagnostics</li><li>OS install and maintenance</li><li>Driver troubleshooting</li></ul>
+      </article>
+      <article>
+        <h3>Build embedded hardware</h3>
+        <svg class="art" viewBox="0 0 300 200" aria-hidden="true"><rect x="100" y="50" width="100" height="100" rx="14"/><circle cx="118" cy="68" r="5"/><path d="M100 72H64L40 48H8"/><path class="flow" style="--d:-0.00s" pathLength="100" d="M100 72H64L40 48H8"/><path d="M100 100H8"/><path class="flow" style="--d:-0.37s" pathLength="100" d="M100 100H8"/><path d="M100 128H64L40 152H8"/><path class="flow" style="--d:-0.74s" pathLength="100" d="M100 128H64L40 152H8"/><path d="M200 72H236L260 48H292"/><path class="flow" style="--d:-1.11s" pathLength="100" d="M200 72H236L260 48H292"/><path d="M200 100H292"/><path class="flow" style="--d:-1.48s" pathLength="100" d="M200 100H292"/><path d="M200 128H236L260 152H292"/><path class="flow" style="--d:-1.85s" pathLength="100" d="M200 128H236L260 152H292"/><path d="M130 50V8"/><path class="flow" style="--d:-2.22s" pathLength="100" d="M130 50V8"/><path d="M170 50V8"/><path class="flow" style="--d:-2.59s" pathLength="100" d="M170 50V8"/><path d="M130 150V192"/><path class="flow" style="--d:-2.96s" pathLength="100" d="M130 150V192"/><path d="M170 150V192"/><path class="flow" style="--d:-3.33s" pathLength="100" d="M170 150V192"/></svg>
+        <p>I connect sensors, screens and microcontrollers, and make the circuit boards they sit on.</p>
+        <ul><li>ESP32 and Arduino</li><li>Sensor integration</li><li>LCD interfacing</li><li>PCB etching and soldering</li><li>AutoCAD</li></ul>
+      </article>
+      <article>
+        <h3>Write code</h3>
+        <svg class="art code" viewBox="0 0 300 200" aria-hidden="true"><rect x="8" y="8" width="284" height="184" rx="20"/><path d="M8 44H292"/><circle cx="30" cy="26" r="5"/><circle cx="48" cy="26" r="5"/><circle cx="66" cy="26" r="5"/><text x="28" y="76" style="--l:0">def fix(pc):</text><text x="48" y="107" style="--l:1">while not pc.works:</text><text x="68" y="138" style="--l:2">diagnose(pc)</text><text x="48" y="169" style="--l:3">return pc</text></svg>
+        <p>Python for software, C/C++ for microcontrollers, and Git to keep track of it all.</p>
+        <ul><li>Python, intermediate</li><li>C/C++ for Arduino</li><li>MySQL</li><li>HTML and CSS, basic</li><li>Git and GitHub</li><li>VS Code and Jupyter</li></ul>
+      </article>
+      <article>
+        <h3>Work with networks</h3>
+        <svg class="art" viewBox="0 0 300 200" aria-hidden="true"><path d="M150 100L46 40"/><path class="flow" style="--d:-0.00s" pathLength="100" d="M150 100L46 40"/><path d="M150 100L254 40"/><path class="flow" style="--d:-0.45s" pathLength="100" d="M150 100L254 40"/><path d="M150 100L46 160"/><path class="flow" style="--d:-0.90s" pathLength="100" d="M150 100L46 160"/><path d="M150 100L254 160"/><path class="flow" style="--d:-1.35s" pathLength="100" d="M150 100L254 160"/><path d="M46 40V160"/><path class="flow" style="--d:-1.80s" pathLength="100" d="M46 40V160"/><path d="M254 40V160"/><path class="flow" style="--d:-2.25s" pathLength="100" d="M254 40V160"/><path d="M46 40H254"/><path class="flow" style="--d:-2.70s" pathLength="100" d="M46 40H254"/><g class="nodes"><circle cx="150" cy="100" r="24"/><circle cx="46" cy="40" r="15"/><circle cx="254" cy="40" r="15"/><circle cx="46" cy="160" r="15"/><circle cx="254" cy="160" r="15"/></g></svg>
+        <p>Learned through Cisco's CCNA coursework, with more than 21 hours of hands-on labs.</p>
+        <ul><li>Switching and routing</li><li>Wired and wireless LANs</li><li>Redundancy protocols</li><li>Cisco Packet Tracer</li></ul>
+      </article>
+    </div>
+    </div>
+  </section>
+
+  <section class="experience band" id="experience">
+    <h2 data-rise>Experience</h2>
+    <div class="years">
+    <div class="year" aria-hidden="true">
+      <p>202<span class="roll"><span>5<br>4<br>3</span></span></p>
+      <p class="span"><span>July to September</span><span>to present</span></p>
+    </div>
+    <ol class="timeline">
+      <li data-in>
+        <p class="when">July to September 2025</p>
+        <div>
+          <h3>IT intern</h3>
+          <p class="where">Open Access BPO, Makati</p>
+          <p>Troubleshot hardware and software, installed operating systems and drivers, and kept end-user machines running well. Learned how helpdesk workflows and enterprise systems work, and coordinated with other teams.</p>
+        </div>
+      </li>
+      <li data-in>
+        <p class="when">2023 to present</p>
+        <div>
+          <h3>PC repair and technical support</h3>
+          <p class="where">Freelance</p>
+          <p>Diagnose hardware, replace components, reinstall operating systems and fix driver and software problems for individual clients.</p>
+        </div>
+      </li>
+      <li data-in>
+        <p class="when">2023 to present</p>
+        <div>
+          <h3>Peer technology tutor</h3>
+          <p class="where">Freelance</p>
+          <p>Teach other students Python, debugging, logic design, and how to assemble and troubleshoot a PC.</p>
+        </div>
+      </li>
+    </ol>
+    </div>
+  </section>
+
+  <section class="projects band" id="projects">
+    <h2 data-rise>Projects</h2>
+    <ul>
+      <li data-in>
+        <div class="shot"><img src="images/projects/oilgrade.webp" width="640" height="400" loading="lazy" alt="Design drawing of the OilGrade machine next to its phone app"></div>
+        <h3>OilGrade</h3>
+        <p>Tests used engine oil and sorts it for re-refining, reuse or safe disposal. Thesis project with a team of four, built and in the prototype phase.</p>
+        <p class="when">Hardware, 2026</p>
+      </li>
+      <li data-in>
+        <div class="shot"><img src="images/projects/ponder.svg" width="640" height="400" loading="lazy" alt="Illustration of a vase in a camera frame replying with a voice message"></div>
+        <h3>Ponder</h3>
+        <p>Turns a photo of an object or artwork into a live voice conversation with an AI. Team project built in under five hours, and a top 5 finalist at OpenAI Build Week Manila.</p>
+        <p class="when">Hackathon</p>
+      </li>
+      <li data-in>
+        <div class="shot"><img src="images/projects/kolektibo.svg" width="640" height="400" loading="lazy" alt="Illustration of three people approving a payment from a shared fund"></div>
+        <h3>Kolektibo</h3>
+        <p>A shared treasury for classes and communities, where money only moves once the right people approve. Team project, one of 60 hackathon entries selected from hundreds.</p>
+        <p class="when">Hackathon</p>
+      </li>
+      <li data-in>
+        <div class="shot"><img src="images/projects/solalign.svg" width="640" height="400" loading="lazy" alt="Illustration of a solar panel turning to follow the sun"></div>
+        <h3>SolAlign</h3>
+        <p>Solar panel that follows the light on two axes, taken from an Arduino prototype to a custom circuit board. Team project.</p>
+        <p class="when">Hardware</p>
+      </li>
+      <li data-in>
+        <div class="shot"><img src="images/projects/xray.svg" width="640" height="400" loading="lazy" alt="Illustration of a chest X-ray with one area highlighted"></div>
+        <h3>Chest <span class="w">X-ray</span> classification</h3>
+        <p>Deep learning model that checks children's chest X-rays for signs of pneumonia, with 98.72% accuracy on test images. Team research experiment in PyTorch.</p>
+        <p class="when">AI</p>
+      </li>
+      <li data-in>
+        <div class="shot"><img src="images/projects/traffic.svg" width="640" height="400" loading="lazy" alt="Illustration of a two-way intersection with a countdown display"></div>
+        <h3>LCD traffic light</h3>
+        <p>Two-way intersection with a two-digit countdown, designed with Karnaugh maps, simulated in Tinkercad and built from logic chips. Team project.</p>
+        <p class="when">Hardware</p>
+      </li>
+      <li data-in>
+        <div class="shot"><img src="images/projects/air.svg" width="640" height="400" loading="lazy" alt="Illustration of dust entering a sensor connected to an ESP32 and an LCD"></div>
+        <h3>Air quality monitor</h3>
+        <p>Measures PM2.5, temperature, humidity and pressure with an ESP32 and shows them on an LCD.</p>
+        <p class="when">Hardware, 2024</p>
+      </li>
+      <li data-in>
+        <div class="shot"><img src="images/projects/queue.svg" width="640" height="400" loading="lazy" alt="Illustration of a priority customer moving to the front of a line"></div>
+        <h3>Customer service queue</h3>
+        <p>Simulates a service desk that handles priority customers first, written in Python with a group.</p>
+        <p class="when">Software, 2024 to 2025</p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="education band" id="education">
+    <h2 data-rise>Education</h2>
+    <div class="grid">
+      <div data-in>
+        <h3>Polytechnic University of the Philippines</h3>
+        <p>BS Computer Engineering, 2023 to present</p>
+        <p class="soft">Microprocessors, computer networks and security, feedback and control systems, computer-aided drafting, data structures and algorithms, object-oriented programming, operating systems.</p>
+      </div>
+      <div data-in>
+        <h3>Manuel G. Araullo High School</h3>
+        <p>STEM, 2021 to 2023</p>
+      </div>
+      <div data-in>
+        <h3>Certifications and courses</h3>
+        <ul>
+          <li><a href="https://www.credly.com/go/5G0PWktq" target="_blank" rel="noopener">GitHub Foundations</a><br>GitHub, June 2025 to June 2028</li>
+          <li><a href="https://bit.ly/4xyE8j5" target="_blank" rel="noopener">CCNA: Switching, Routing and Wireless Essentials</a><br>Cisco</li>
+          <li>Python, Git and GitHub courses<br>DataCamp</li>
+        </ul>
+      </div>
+      <div data-in>
+        <h3>Organizations</h3>
+        <ul>
+          <li><strong>PUP The Programmers' Guild</strong><br>Devskolar, since June 2025</li>
+          <li><strong>ICPEP SE, PUP Manila</strong><br>Member, since December 2024</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2 data-rise>Let's work together</h2>
+    <div class="reach">
+      <p class="address"><a href="mailto:janshello15@gmail.com">janshello15@gmail.com</a></p>
+      <p class="actions">
+        <button type="button" class="button" id="copy-email">Copy email</button>
+        <a class="quiet" href="https://www.linkedin.com/in/jscabilin" target="_blank" rel="noopener">LinkedIn</a>
+      </p>
+    </div>
+  </section>
+</main>
+
+<script src="heat.js"></script>
+<script src="main.js" onerror="document.documentElement.classList.remove('js')"></script>
+</body>
+</html>

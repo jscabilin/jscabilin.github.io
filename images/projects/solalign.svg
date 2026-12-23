@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+<defs>
+<radialGradient id="bg" gradientUnits="userSpaceOnUse" cx="320" cy="60" r="470"><stop offset="0" stop-color="#de4a3a"/><stop offset=".45" stop-color="#3a1290"/><stop offset="1" stop-color="#12083c"/></radialGradient>
+<linearGradient id="hot" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#de206e"/><stop offset=".55" stop-color="#ff5c20"/><stop offset="1" stop-color="#ffc230"/></linearGradient>
+<linearGradient id="cool" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#2a0f8a"/><stop offset="1" stop-color="#7c12a0"/></linearGradient>
+<radialGradient id="sun"><stop offset="0" stop-color="#fff8dc"/><stop offset=".45" stop-color="#ffc230"/><stop offset="1" stop-color="#ff5c20"/></radialGradient>
+<radialGradient id="halo"><stop offset="0" stop-color="#ffc230" stop-opacity=".75"/><stop offset=".5" stop-color="#ff5c20" stop-opacity=".35"/><stop offset="1" stop-color="#ff5c20" stop-opacity="0"/></radialGradient>
+</defs>
+<style>.flow{fill:none;stroke-linecap:round;stroke-dasharray:14 86;animation:f 2.4s linear infinite}@keyframes f{from{stroke-dashoffset:14}to{stroke-dashoffset:-86}}.s{transform-origin:320px 300px;animation:s 9s ease-in-out infinite alternate}@keyframes s{from{transform:rotate(-58deg)}to{transform:rotate(58deg)}}.p{transform-origin:320px 252px;animation:p 9s ease-in-out infinite alternate}@keyframes p{from{transform:rotate(-24deg)}to{transform:rotate(24deg)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="640" height="400" fill="url(#bg)"/>
+
+<path d="M70 300A250 250 0 0 1 570 300" fill="none" stroke="#fff8ee" stroke-opacity=".35" stroke-width="3" stroke-dasharray="3 14" stroke-linecap="round"/>
+<g class="s"><circle cx="320" cy="50" r="105" fill="url(#halo)"/><circle cx="320" cy="50" r="33" fill="url(#sun)"/></g>
+<path d="M0 340C120 312 220 346 330 332s210-20 310 6v62H0z" fill="#150843"/><path d="M0 366c140-20 300 8 640-8v42H0z" fill="#0d052c"/>
+<path d="M308 246h24l8 112h-40z" fill="#8f7ac8"/><rect x="262" y="352" width="116" height="18" rx="9" fill="#b9a6ea"/>
+<g class="p"><g transform="translate(320 226)"><path d="M-127-74H124L93 38H-158z" fill="#fff8ee" stroke="#fff8ee" stroke-width="6" stroke-linejoin="round"/><path d="M-120 -66h42l-9 29h-42z" fill="url(#cool)" stroke="#b79cff" stroke-width="2.5"/><path d="M-72 -66h42l-9 29h-42z" fill="url(#cool)" stroke="#b79cff" stroke-width="2.5"/><path d="M-24 -66h42l-9 29h-42z" fill="url(#cool)" stroke="#b79cff" stroke-width="2.5"/><path d="M24 -66h42l-9 29h-42z" fill="url(#cool)" stroke="#b79cff" stroke-width="2.5"/><path d="M72 -66h42l-9 29h-42z" fill="url(#cool)" stroke="#b79cff" stroke-width="2.5"/><path d="M-129 -32h42l-9 29h-42z" fill="url(#cool)" stroke="#b79cff" stroke-width="2.5"/><path d="M-81 -32h42l-9 29h-42z" fill="url(#cool)" stroke="#b79cff" stroke-width="2.5"/><path d="M-33 -32h42l-9 29h-42z" fill="url(#cool)" stroke="#b79cff" stroke-width="2.5"/><path d="M15 -32h42l-9 29h-42z" fill="url(#cool)" stroke="#b79cff" stroke-width="2.5"/><path d="M63 -32h42l-9 29h-42z" fill="url(#cool)" stroke="#b79cff" stroke-width="2.5"/><path d="M-138 2h42l-9 29h-42z" fill="url(#cool)" stroke="#b79cff" stroke-width="2.5"/><path d="M-90 2h42l-9 29h-42z" fill="url(#cool)" stroke="#b79cff" stroke-width="2.5"/><path d="M-42 2h42l-9 29h-42z" fill="url(#cool)" stroke="#b79cff" stroke-width="2.5"/><path d="M6 2h42l-9 29h-42z" fill="url(#cool)" stroke="#b79cff" stroke-width="2.5"/><path d="M54 2h42l-9 29h-42z" fill="url(#cool)" stroke="#b79cff" stroke-width="2.5"/></g></g>
+<circle cx="320" cy="262" r="15" fill="#ffc230"/>
+</svg>
